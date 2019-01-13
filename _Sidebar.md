@@ -1,20 +1,39 @@
+## Guides
+
+New Method Checklist  
+Test Environments
+
 ## Relations
 
-Available geometric relations.
+<details> <summary> <b>Curves</b> </summary>
 
-Curves  
-CurveToCurve
+<details> <summary>Properties</summary>
 
-## Reviews
+* GroupsByColinearity  
+* GroupsByColinearityIndexMap
+</details>
 
-Available review methods.
+<details> <summary>Methods</summary>
 
-### Curves
+* GroupByColinearity  
+* PointsFromIntersection
+</details>
 
-GroupByColinearity  
-PointsFromIntersection
+</details>
 
-### CurveToCurve
+<details> <summary> <b>CurveToCurve</b> </summary>
 
-IfIntersectionExists  
-PointsFromIntersection
+<details> <summary>Properties</summary>
+
+* AllPointsFromIntersection
+* IntersectionExists
+* UniquePointsFromIntersection
+</details>
+
+<details> <summary>Methods</summary>
+
+* IfIntersectionExists  
+* PointsFromIntersection
+</details>
+
+</details>
