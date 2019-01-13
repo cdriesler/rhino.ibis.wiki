@@ -1,13 +1,13 @@
 ## Relations
 
-Currently available geometric relations.
+Available geometric relations.
 
 Curves  
 CurveToCurve
 
 ## Reviews
 
-Currently available review methods for each relation.
+Available review methods.
 
 ### Curves
 
