@@ -1,6 +1,6 @@
 Description
 
-Lastest in Update
+Latest in Update
 
 New Method Checklist
 
